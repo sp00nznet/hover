@@ -176,7 +176,7 @@ if ((Test-Path 'game\hover\HOVER.EXE') -and -not $Force) {
     }
   }
   if (-not $Game) {
-    # A download of it nearby: archive.org's is hoverwindows95.zip.
+    # A zip or disc image of yours nearby.
     foreach ($d in @($Root, (Split-Path -Parent $Root), (Join-Path $env:USERPROFILE 'Downloads'))) {
       $f = Get-ChildItem $d -File -Filter 'hover*' -ErrorAction SilentlyContinue |
         Where-Object { $_.Extension -match '^\.(zip|iso|cue)$' } | Select-Object -First 1

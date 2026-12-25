@@ -143,8 +143,7 @@ can draw any craft's view, and the simulation is deterministic per tick.
 - **Quake / Half-Life maps** as a stretch: `.map` brush files flatten to
   line maps too (hlmapgen writes them), so the generator can target both.
 - **Texture and sound packs** (see sections 1 and 3) are mods like any other.
-- **Community content**: archive.org has only the game itself
-  (`microsoft_hover`, the Windows 95 folder). No fan levels or editors
+- **Community content**: no fan levels or editors
   turned up, so the level tools here are the first.
 
 ## 7. Everything else

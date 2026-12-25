@@ -54,7 +54,7 @@ def write(rel, data):
 def from_zip(z, label):
     names = [n for n in z.namelist() if not n.endswith('/')]
     pre = pick(names)
-    if pre is None:                         # archive.org wraps the game zip in another zip
+    if pre is None:                         # some copies wrap the game zip in another zip
         for n in names:
             if n.lower().endswith('.zip'):
                 with zipfile.ZipFile(io.BytesIO(z.read(n))) as inner:

@@ -123,7 +123,7 @@ step "Copying your copy of Hover! into game/hover"
 if done_already game/hover/HOVER.EXE; then say "  Already there (skipping)."; else
   if [ -z "$GAME" ]; then
     # A mounted CD (the Windows 95 CD keeps it in FUNSTUFF/HOVER), then a
-    # download nearby: archive.org's is hoverwindows95.zip.
+    # zip or disc image of yours nearby.
     for m in /media/"$USER" /run/media/"$USER"; do
       [ -d "$m" ] || continue
       exe=$(find "$m" -maxdepth 4 -iname hover.exe -print -quit 2>/dev/null)
